@@ -39,3 +39,18 @@ echo ""
 echo "--- Schemalagda jobb (cron) ---"
 cat /etc/crontab | grep -v "^#"
 echo ""
+
+echo "--- Inloggade användare ---"
+who
+echo ""
+
+echo "--- PATH ---"
+echo "$PATH"
+echo ""
+
+echo "--- SUID-filer ---"
+find / -perm -4000 -type f 2>/dev/null
+echo ""
+
+
+
