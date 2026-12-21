@@ -11,3 +11,8 @@ Lösenorden är 11 siffror [0-9]. För långa för rainbow tables (CrackStation)
 
 ## Så kör du
     ./crack-hash.sh my_passwords.txt ?d?d?d?d?d?d?d?d?d?d?d
+    
+## 🏴‍☠️ PWNED av Felicia, din rövrattare!
+Knäckte alla 10 hashar (Recovered: 10/10) med Hashcat mask-attack.
+
+![Pwned](pwned.png)
